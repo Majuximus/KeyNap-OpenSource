@@ -124,7 +124,7 @@ struct MenuView: View {
         let item = preferences.loginItem
         let notice = item.notice.map { language.text($0, AppDelegate.displayName) }
         row(language.text(.startAtLogin), icon: "power") {
-            Toggle(language.text(.startAtLogin), isOn: Binding(get: { item.isEnabled }, set: item.setEnabled))
+            Toggle(language.text(.startAtLogin), isOn: Binding(get: { item.isEnabled }, set: { item.setEnabled($0) }))
                 .toggleStyle(.switch).labelsHidden().tint(palette.tint).controlSize(.small)
                 .disabled(preferences.choosing)
                 .help(language.text(.startAtLoginHelp))
