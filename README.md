@@ -1,5 +1,7 @@
 # Input Pause for macOS
 
+[![macOS checks](https://github.com/Majuximus/KeyNap-OpenSource/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Majuximus/KeyNap-OpenSource/actions/workflows/check.yml)
+
 [Deutsch](README.de.md) · [Privacy](Docs/Privacy.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [GPLv3](LICENSE)
 
 Pause keyboard, mouse and trackpad input while keeping the screen visible. Use the same shortcut to resume. This free macOS utility runs locally, with no account, usage limit or in-app purchases.

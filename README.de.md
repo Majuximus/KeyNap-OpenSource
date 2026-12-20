@@ -1,5 +1,7 @@
 # Input Pause für macOS
 
+[![Status der macOS-Tests](https://github.com/Majuximus/KeyNap-OpenSource/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Majuximus/KeyNap-OpenSource/actions/workflows/check.yml)
+
 [English](README.md) · [Datenschutz](Docs/Datenschutz.md) · [Mitwirken](CONTRIBUTING.md) · [Sicherheit](SECURITY.md) · [GPLv3](LICENSE)
 
 Unterbrich Eingaben über Tastatur, Maus und Trackpad, während der Bildschirm sichtbar bleibt. Mit demselben Kürzel gibst du die Eingaben wieder frei. Die App läuft lokal, kostenlos und ohne Konto, Zeitbeschränkung oder In-App-Käufe.
